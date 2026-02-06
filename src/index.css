@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@theme {
+    --font-sans: 'Outfit', sans-serif;
+    --color-brand-primary: #6366f1;
+    --color-brand-secondary: #bef264;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+    color: #f8fafc;
+    font-family: var(--font-sans);
+    min-height: 100vh;
+}
